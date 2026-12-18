@@ -114,6 +114,9 @@ An **LLM Gateway** (also known as an **AI Gateway** or **LLM Proxy**) acts as an
 - 🔌 **[Envoy AI Gateway (Agent Router)](https://github.com/theagentrouter/agent-router)** [![Stars](https://img.shields.io/github/stars/theagentrouter/agent-router?style=social&color=white)](https://github.com/theagentrouter/agent-router/stargazers)  
   Manages unified access, credential rotation, and intelligent policy enforcement for generative AI services built natively on Envoy Gateway.
 
+- 🧩 **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  MIT-licensed, self-hosted AI API gateway and token relay written in Go and React, with OpenAI and Anthropic compatibility, multi-upstream key pools and automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🏗️ Recommended Architecture Patterns
